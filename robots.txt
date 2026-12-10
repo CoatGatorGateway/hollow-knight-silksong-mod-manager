@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coatgatorgateway.github.io/hollow-knight-silksong-mod-manager/sitemap.xml

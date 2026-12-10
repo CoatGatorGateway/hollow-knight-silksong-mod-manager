@@ -1,0 +1,16 @@
+hollow-knight
+hollow-knight-windows
+hollow-knight-offline
+hollow-knight-tool
+hollow-knight-silksong
+silksong
+mod-manager
+modding
+hollow-knight-save-editor
+hollow-knight-config-editor
+hollow-knight-profile-manager
+hollow-knight-silksong-mod-manager
+silksong-mod-manager
+hollow-knight-mod-install
+hollow-knight-dependency-check
+hollow-knight-load-order
